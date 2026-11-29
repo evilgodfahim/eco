@@ -5,6 +5,24 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Taiwan’s ruling party gains ground in local elections</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections</link>
+      <description>And a reverse for the opposition, which favours closer links with China</description>
+      <pubDate>Sun, 29 Nov 2026 12:31:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Romanisation of Hindi</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi</link>
+      <description>Language is an emotional issue. Script is mostly about convenience</description>
+      <pubDate>Sun, 29 Nov 2026 10:48:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>The first skirmish over the Democrats’ future</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future</link>
+      <description>Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate</description>
+      <pubDate>Sun, 29 Nov 2026 09:20:30 +0000</pubDate>
+    </item>
+    <item>
       <title>Checks and Balance newsletter: How GTA helped build the AI revolution</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution</link>
       <description>John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy</description>
@@ -2985,24 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/12/bartleby-newsletter-tiny-workplace-triumphs</link>
       <description>Andrew Palmer, our Bartleby columnist, celebrates our readers’ finest micro-achievements</description>
       <pubDate>Mon, 12 Oct 2026 13:52:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Donald Trump is again threatening to cut off arms to Ukraine</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/12/donald-trump-is-again-threatening-to-cut-off-arms-to-ukraine</link>
-      <description>His diesel deal with Russia may prove as illusory as his “energy ceasefire”</description>
-      <pubDate>Mon, 12 Oct 2026 12:00:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Saudi Arabia is increasingly under siege</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/11/saudi-arabia-is-increasingly-under-siege</link>
-      <description>The Saudis have no good options against deadly strikes by Yemeni rebels</description>
-      <pubDate>Sun, 11 Oct 2026 16:33:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Jon Ossoff guide to being a Democrat</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/11/the-jon-ossoff-guide-to-being-a-democrat</link>
-      <description>A rising star in Georgia pairs bland governing with hot rhetoric</description>
-      <pubDate>Sun, 11 Oct 2026 16:10:46 +0000</pubDate>
     </item>
   </channel>
 </rss>
