@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Why El Niño spells famine for the Horn of Africa</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa</link>
+      <description>Climate, conflict and callousness are pushing the region towards disaster</description>
+      <pubDate>Sun, 29 Nov 2026 12:53:51 +0000</pubDate>
+    </item>
+    <item>
       <title>Taiwan’s ruling party gains ground in local elections</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections</link>
       <description>And a reverse for the opposition, which favours closer links with China</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/12/a-nobel-prize-for-how-to-keep-economies-on-even-keel</link>
       <description>Two “New Keynesians”, Robert Hall and Michael Woodford, win the highest honour in economics</description>
       <pubDate>Mon, 12 Oct 2026 16:29:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bartleby newsletter: Tiny workplace triumphs</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/12/bartleby-newsletter-tiny-workplace-triumphs</link>
-      <description>Andrew Palmer, our Bartleby columnist, celebrates our readers’ finest micro-achievements</description>
-      <pubDate>Mon, 12 Oct 2026 13:52:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
