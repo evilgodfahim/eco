@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Spanish voters eject Pedro Sánchez from power</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power</link>
+      <description>With a massive turnout, Spain becomes the latest European country to swing right</description>
+      <pubDate>Sun, 29 Nov 2026 22:30:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>America is snatching many of Europe’s best founders</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders</link>
+      <description>To produce more unicorns, the old continent needs to convince its entrepreneurs to stay</description>
+      <pubDate>Sun, 29 Nov 2026 20:53:47 +0000</pubDate>
+    </item>
+    <item>
       <title>Why El Niño spells famine for the Horn of Africa</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa</link>
       <description>Climate, conflict and callousness are pushing the region towards disaster</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/10/12/ais-transformation-of-mathematics-is-a-turning-point-for-science</link>
       <description>Other disciplines should take heed</description>
       <pubDate>Mon, 12 Oct 2026 17:43:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s hidden levies are becoming more visible</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/10/12/chinas-hidden-levies-are-becoming-more-visible</link>
-      <description>Taxpayers now owe more. But is more owed to taxpayers?</description>
-      <pubDate>Mon, 12 Oct 2026 16:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Nobel prize for how to keep economies on even keel</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/12/a-nobel-prize-for-how-to-keep-economies-on-even-keel</link>
-      <description>Two “New Keynesians”, Robert Hall and Michael Woodford, win the highest honour in economics</description>
-      <pubDate>Mon, 12 Oct 2026 16:29:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
