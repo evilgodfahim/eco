@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Well Informed newsletter: examining the “extreme exercise hypothesis”</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis</link>
+      <description>Everyone agrees that exercise is good for you. But Tim Cross, our senior science writer, asks whether you can overdo it</description>
+      <pubDate>Fri, 04 Dec 2026 14:59:27 +0000</pubDate>
+    </item>
+    <item>
       <title>Jensen Huang’s testimony raises tricky new questions for Nvidia</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia</link>
       <description>The tech boss failed to settle lawmakers’ doubts</description>
@@ -179,9 +185,9 @@
       <pubDate>Thu, 03 Dec 2026 10:19:15 +0000</pubDate>
     </item>
     <item>
-      <title>When China makes everything</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/12/03/when-china-makes-everything</link>
-      <description>Other countries must reduce the risks of dependency on an adversary</description>
+      <title>Why the world’s democracies must out-manufacture China</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/12/03/why-the-worlds-democracies-must-out-manufacture-china</link>
+      <description>Other countries can reduce their vulnerability</description>
       <pubDate>Thu, 03 Dec 2026 10:10:08 +0000</pubDate>
     </item>
     <item>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/18/as-america-turns-against-ukraine-europe-stands-alone</link>
       <description>But Europeans cannot fully replace American support, and they face trouble at home</description>
       <pubDate>Sun, 18 Oct 2026 18:54:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Republicans’ identity crisis in Texas</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/18/republicans-identity-crisis-in-texas</link>
-      <description>The old campaign messages aren’t working and the new ones are risky</description>
-      <pubDate>Sun, 18 Oct 2026 15:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
