@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Checks and Balance newsletter: Congress has stirred to life</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life</link>
+      <description>Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill</description>
+      <pubDate>Sat, 05 Dec 2026 13:09:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Can ultra-processed foods be healthy?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy</link>
       <description>A new definition from the American government clarifies how</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/18/the-ai-industrys-gigantic-debts-are-making-investors-nervous</link>
       <description>Who will be left to pick up the bill in the event of a crash?</description>
       <pubDate>Sun, 18 Oct 2026 20:19:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>France’s devastation and its aftermath</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/18/frances-devastation-and-its-aftermath</link>
-      <description>The violence will benefit the extremes</description>
-      <pubDate>Sun, 18 Oct 2026 19:28:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
