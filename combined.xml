@@ -5,6 +5,54 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Stock markets are tuning out Trump on tariffs</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs</link>
+      <description>But oil traders are still watching the White House</description>
+      <pubDate>Mon, 07 Dec 2026 21:49:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>The screen-time theory of teenage mental health needs a rethink</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink</link>
+      <description>Our analysis suggests American teens are cheering up without logging off of social media</description>
+      <pubDate>Mon, 07 Dec 2026 18:22:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Café Europa newsletter: Kyiv, Hanoi and Europe’s soul</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul</link>
+      <description>Matt Steinglass, our Europe editor, on the destruction of the European city</description>
+      <pubDate>Mon, 07 Dec 2026 17:35:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gadi Eisenkot’s bid to form Israel’s government is a gamble</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble</link>
+      <description>After weeks of coalition talks, he has a narrow path to power</description>
+      <pubDate>Mon, 07 Dec 2026 17:12:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>K-Pop diplomacy: how Japan and South Korea are becoming friends</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends</link>
+      <description>Menacing neighbours, an unreliable ally, and generational change explain the new warmth</description>
+      <pubDate>Mon, 07 Dec 2026 16:45:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>China is opening up to the world, 30 days at a time</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time</link>
+      <description>Visa-free travel is boosting tourism and, China hopes, its image</description>
+      <pubDate>Mon, 07 Dec 2026 16:36:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bartleby newsletter: Agents are even more irritating than people</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people</link>
+      <description>Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management</description>
+      <pubDate>Mon, 07 Dec 2026 15:13:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Climate Issue newsletter: The greatest geoscientific show on Earth</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/07/the-climate-issue-newsletter-the-greatest-geoscientific-show-on-earth</link>
+      <description>Oliver Morton, our planetary-affairs editor, at the annual gathering of the American Geophysical Union</description>
+      <pubDate>Mon, 07 Dec 2026 12:41:16 +0000</pubDate>
+    </item>
+    <item>
       <title>Why a President Marine Le Pen could cripple the EU</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu</link>
       <description>The leader of France’s populist right thinks Europe is a tool of Germany</description>
@@ -17,9 +65,9 @@
       <pubDate>Sun, 06 Dec 2026 18:19:02 +0000</pubDate>
     </item>
     <item>
-      <title>China’s mighty oil majors have had a rollercoaster year</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year</link>
-      <description>PetroChina and Sinopec are now riding high. But can it last?</description>
+      <title>China’s oil giants are winning big from the Gulf crisis</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/06/chinas-oil-giants-are-winning-big-from-the-gulf-crisis</link>
+      <description>But it could cause lasting troubles</description>
       <pubDate>Sun, 06 Dec 2026 18:17:17 +0000</pubDate>
     </item>
     <item>
@@ -1215,6 +1263,12 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/16/barack-obamas-acolytes-are-coming-to-power</link>
       <description>As Democrats consider their next steps, a new cohort offers post-partisan rhetoric and populist policy</description>
       <pubDate>Mon, 16 Nov 2026 18:40:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Economist Today: Iran is functioning without a supreme leader</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/16/the-economist-today-iran-is-functioning-without-a-supreme-leader</link>
+      <description>A new Bond has been chosen</description>
+      <pubDate>Mon, 16 Nov 2026 18:40:00 +0000</pubDate>
     </item>
     <item>
       <title>Bangladesh is no longer a development superstar</title>
@@ -2949,60 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/20/europes-dependence-on-america-in-space-is-hard-to-escape</link>
       <description>To reach autonomy in rockets and satellites, the continent needs more thrust</description>
       <pubDate>Tue, 20 Oct 2026 17:37:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s universities are rich. But they&apos;re getting squeezed</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/10/20/chinas-universities-are-rich-but-theyre-getting-squeezed</link>
-      <description>Researchers can’t escape a bleak economy</description>
-      <pubDate>Tue, 20 Oct 2026 16:51:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Middle East Dispatch newsletter: Why Lebanon is in limbo</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/20/middle-east-dispatch-newsletter-why-lebanon-is-in-limbo</link>
-      <description>Fraser McIlwraith, our foreign correspondent, explains why talks between Israel and Lebanon are unlikely to yield productive results</description>
-      <pubDate>Tue, 20 Oct 2026 16:43:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Analysing Africa newsletter: Joseph Kabila’s gamble in eastern Congo</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/20/analysing-africa-newsletter-joseph-kabilas-gamble-in-eastern-congo</link>
-      <description>John McDermott, our chief Africa correspondent, explains why the former president is backing the M23 armed group</description>
-      <pubDate>Tue, 20 Oct 2026 16:35:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Indonesia’s experiment with populism is wavering</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/10/20/indonesias-experiment-with-populism-is-wavering</link>
-      <description>How will Prabowo Subianto respond to crashing approval ratings?</description>
-      <pubDate>Tue, 20 Oct 2026 16:28:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Asia Bulletin newsletter: Russia’s Japanese hostage</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/10/20/asia-bulletin-newsletter-russias-japanese-hostage</link>
-      <description>Noah Sneider, our East Asia bureau chief, asks what Russia hopes to gain by arresting a Japanese journalist</description>
-      <pubDate>Tue, 20 Oct 2026 11:21:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Everything is going wrong for Muhammad bin Salman</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/19/everything-is-going-wrong-for-muhammad-bin-salman</link>
-      <description>This is his annus horribilis</description>
-      <pubDate>Mon, 19 Oct 2026 20:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>America’s new era of private science</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/10/19/americas-new-era-of-private-science</link>
-      <description>The future of innovation may be research outside universities</description>
-      <pubDate>Mon, 19 Oct 2026 18:31:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who will buy $120bn-worth of fresh Japanese government bonds?</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/19/who-will-buy-120bn-worth-of-fresh-japanese-government-bonds</link>
-      <description>Japan wants its pension fund and households to buy more government debt</description>
-      <pubDate>Mon, 19 Oct 2026 18:11:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Americans have stopped buying new homes</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/10/19/why-americans-have-stopped-buying-new-homes</link>
-      <description>Mortgage lock-in is preventing nearly 1m property sales a year</description>
-      <pubDate>Mon, 19 Oct 2026 17:48:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
