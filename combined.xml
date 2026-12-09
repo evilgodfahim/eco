@@ -5,7 +5,13 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
-      <title>Is Bitcoin dead, for real this time?</title>
+      <title>Gulf allies are angry with Donald Trump and Democrats alike</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike</link>
+      <description>They are furious with America, but also fear abandonment</description>
+      <pubDate>Tue, 08 Dec 2026 21:39:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is bitcoin dead, for real this time?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time</link>
       <description>A cryptography breakthrough would be the final nail in the coffin</description>
       <pubDate>Tue, 08 Dec 2026 19:02:14 +0000</pubDate>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/10/21/polls-suggest-a-sweeping-democratic-victory-history-suggests-caution</link>
       <description>Predictable polling errors might reduce the size of the midterms margin</description>
       <pubDate>Wed, 21 Oct 2026 18:43:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is Netflix losing the plot?</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/21/is-netflix-losing-the-plot</link>
-      <description>The rise of YouTube has shifted the ground under the streamer’s feet</description>
-      <pubDate>Wed, 21 Oct 2026 18:37:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
