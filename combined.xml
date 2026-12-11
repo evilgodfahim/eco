@@ -5,6 +5,30 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Putin’s war moves to Kyiv’s streets</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/11/putins-war-moves-to-kyivs-streets</link>
+      <description>A suspected car bomb suggests his agents are back at work in Ukraine</description>
+      <pubDate>Fri, 11 Dec 2026 19:28:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cover Story newsletter: How Putin’s war is wrecking Russia</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia</link>
+      <description>An exclusive look at how we designed our cover</description>
+      <pubDate>Fri, 11 Dec 2026 18:55:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>How long should you leave food on the table?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table</link>
+      <description>Our holiday guide to keeping stomach bugs at bay</description>
+      <pubDate>Fri, 11 Dec 2026 17:34:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Drum Tower newsletter: An arms race in space</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space</link>
+      <description>China is America’s new rival in orbit, writes Anton La Guardia, our diplomatic editor</description>
+      <pubDate>Fri, 11 Dec 2026 11:12:08 +0000</pubDate>
+    </item>
+    <item>
       <title>The Ukraine war is among the deadliest in two centuries</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries</link>
       <description>Our analysis of historical conflicts</description>
@@ -273,6 +297,12 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing</link>
       <description>Despite abysmal governance, Pakistan’s teeming megacity absorbs young masses</description>
       <pubDate>Wed, 09 Dec 2026 18:01:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Economist Pro newsletter: Will China take all manufacturing?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing</link>
+      <description>“A transformation has occurred in the past 15 years and there is little sign of it stopping,” writes Kenneth Cukier, our deputy executive editor</description>
+      <pubDate>Wed, 09 Dec 2026 14:14:23 +0000</pubDate>
     </item>
     <item>
       <title>Middle East Dispatch newsletter: The quandary facing Gulf leaders</title>
@@ -677,6 +707,12 @@
       <pubDate>Wed, 02 Dec 2026 15:43:20 +0000</pubDate>
     </item>
     <item>
+      <title>The Economist Pro newsletter: Robots are coming</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/02/the-economist-pro-newsletter-robots-are-coming</link>
+      <description>Kenneth Cukier, our deputy executive editor, on the consequences of machine rise</description>
+      <pubDate>Wed, 02 Dec 2026 13:34:12 +0000</pubDate>
+    </item>
+    <item>
       <title>The Democrats’ plans to help Ukraine</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine</link>
       <description>Expect bills, investigations and setbacks</description>
@@ -1065,6 +1101,12 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill</link>
       <description>Too many people are getting cash intended for the most disabled</description>
       <pubDate>Wed, 25 Nov 2026 15:46:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Economist Pro newsletter: In praise of spectacular data</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/11/25/the-economist-pro-newsletter-in-praise-of-spectacular-data</link>
+      <description>Kenneth Cukier, our deputy executive editor, argues that the lifeblood of modern economies is not so much energy or AI, but information.</description>
+      <pubDate>Wed, 25 Nov 2026 13:33:52 +0000</pubDate>
     </item>
     <item>
       <title>The rich world’s sexual recession is getting worse</title>
@@ -2961,48 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/26/the-economist-is-hiring-a-video-editor</link>
       <description>Join our editorial video department in New York</description>
       <pubDate>Mon, 26 Oct 2026 17:50:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Russia has seized a Japanese journalist</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/10/26/russia-has-seized-a-japanese-journalist</link>
-      <description>Vladimir Putin may be preparing for a prisoner exchange. Pressuring Japan also pleases China</description>
-      <pubDate>Mon, 26 Oct 2026 17:16:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Climate Issue newsletter: How slow can you go?</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/10/26/the-climate-issue-newsletter-how-slow-can-you-go</link>
-      <description>Oliver Morton, our planetary-affairs editor, laments the speed at which the IPCC delivers vital climatic stocktakes</description>
-      <pubDate>Mon, 26 Oct 2026 17:03:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s most successful Astroturf operation: grassroots football</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/10/26/chinas-most-successful-astroturf-operation-grassroots-football</link>
-      <description>Provincial leagues spur spending and a hometown renaissance</description>
-      <pubDate>Mon, 26 Oct 2026 15:24:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bartleby newsletter: In praise of praise</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/26/bartleby-newsletter-in-praise-of-praise</link>
-      <description>Andrew Palmer, our Bartleby columnist, thinks you did a great job today</description>
-      <pubDate>Mon, 26 Oct 2026 12:28:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aleksandar Vucic, Serbia’s autocrat, loses to a bunch of students</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/26/aleksandar-vucic-serbias-autocrat-loses-to-a-bunch-of-students</link>
-      <description>A leaderless protest movement hopes to turn the country into a true democracy</description>
-      <pubDate>Mon, 26 Oct 2026 09:13:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lula, the great survivor, makes history</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/10/26/lula-the-great-survivor-makes-history</link>
-      <description>His defeated rival has fled to the United States</description>
-      <pubDate>Mon, 26 Oct 2026 05:48:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Back in Venezuela, María Corina Machado may speed the return of democracy</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/10/25/back-in-venezuela-maria-corina-machado-may-speed-the-return-of-democracy</link>
-      <description>She will push for elections to happen sooner than Donald Trump had in mind</description>
-      <pubDate>Sun, 25 Oct 2026 23:42:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
