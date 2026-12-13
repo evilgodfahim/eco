@@ -5,6 +5,24 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>When will AI start improving itself recursively?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively</link>
+      <description>Researchers at the field’s biggest conference are divided</description>
+      <pubDate>Sun, 13 Dec 2026 15:50:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>India is embarrassing itself with its approach to Pakistan</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan</link>
+      <description>The bigger, more powerful country comes off as small-minded</description>
+      <pubDate>Sun, 13 Dec 2026 12:32:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>European banks lack continental scale. Can they bulk up?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up</link>
+      <description>Consolidation is happening, but only country by country</description>
+      <pubDate>Sun, 13 Dec 2026 11:27:47 +0000</pubDate>
+    </item>
+    <item>
       <title>A series of sordid scandals discredits American sports betting</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting</link>
       <description>They are making clear the social cost of increased gambling</description>
@@ -2985,24 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/27/the-war-room-newsletter-the-hot-politics-of-missile-warning-systems</link>
       <description>Alex Turner, our defence editor, analyses whether America intentionally withheld intelligence from Ukraine</description>
       <pubDate>Tue, 27 Oct 2026 12:53:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>American bosses are desperately trying to de-MAGAfy</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/27/american-bosses-are-desperately-trying-to-de-magafy</link>
-      <description>Ahead of the midterms, corporations want to win back favour with the Democrats</description>
-      <pubDate>Tue, 27 Oct 2026 10:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wanted: a researcher/news assistant in Tokyo</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/10/27/wanted-a-researchernews-assistant-in-tokyo</link>
-      <description>Work with the East Asia bureau of The Economist</description>
-      <pubDate>Tue, 27 Oct 2026 10:37:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Don’t expect supersize profits from Anthropic soon</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/26/dont-expect-supersize-profits-from-anthropic-soon</link>
-      <description>Lurking in its IPO prospectus are warnings of challenges ahead</description>
-      <pubDate>Mon, 26 Oct 2026 22:23:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
