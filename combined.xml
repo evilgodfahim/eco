@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>David Lisnard’s surge is upending France’s presidential race</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race</link>
+      <description>Lisnardmania is energising the centre of French politics, at last</description>
+      <pubDate>Sun, 13 Dec 2026 21:28:34 +0000</pubDate>
+    </item>
+    <item>
       <title>When will AI start improving itself recursively?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively</link>
       <description>Researchers at the field’s biggest conference are divided</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/27/middle-east-dispatch-newsletter-election-day-in-israel</link>
       <description>Anshel Pfeffer, our Israel correspondent, on the mood across the country as people vote</description>
       <pubDate>Tue, 27 Oct 2026 15:10:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>The War Room newsletter: The hot politics of missile-warning systems</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/27/the-war-room-newsletter-the-hot-politics-of-missile-warning-systems</link>
-      <description>Alex Turner, our defence editor, analyses whether America intentionally withheld intelligence from Ukraine</description>
-      <pubDate>Tue, 27 Oct 2026 12:53:22 +0000</pubDate>
     </item>
   </channel>
 </rss>
