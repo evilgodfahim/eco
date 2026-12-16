@@ -5,6 +5,60 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Disney World and the paradox at the heart of America’s economy</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy</link>
+      <description>The park also offers a lesson in price discrimination (and a lot of fun)</description>
+      <pubDate>Tue, 15 Dec 2026 22:06:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Despite high-tech successes, China’s economy will struggle in 2027</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027</link>
+      <description>Trade wars and weak employment are compounding gloom</description>
+      <pubDate>Tue, 15 Dec 2026 21:52:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>The big mouths of Donald Trump and Vladimir Putin</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin</link>
+      <description>From world leaders to weekly columnists, everyone does better with a word limit</description>
+      <pubDate>Tue, 15 Dec 2026 21:49:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Before we reveal our country of the year, we assess past winners</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners</link>
+      <description>We sometimes hope a bit too much</description>
+      <pubDate>Tue, 15 Dec 2026 21:20:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Europe’s banks measure up to America’s better than you might think</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think</link>
+      <description>Their Wall St envy is misplaced</description>
+      <pubDate>Tue, 15 Dec 2026 19:20:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Donald Trump’s seized tankers are absurdly costly</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly</link>
+      <description>Grabbing them turns out to be the easy part</description>
+      <pubDate>Tue, 15 Dec 2026 18:35:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asia Bulletin: Takaichi Sanae’s costly gamble</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble</link>
+      <description>Aaron Connelly, Asia diplomatic editor, asks whether Japan’s prime minister is squandering her popularity</description>
+      <pubDate>Tue, 15 Dec 2026 18:26:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analysing Africa newsletter: Is there an African country of the year?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year</link>
+      <description>John McDermott, our chief Africa correspondent, considers the continent’s candidates</description>
+      <pubDate>Tue, 15 Dec 2026 16:28:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyber-attacks surged in “Black October”. November was blacker</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/12/15/cyber-attacks-surged-in-black-october-november-was-blacker</link>
+      <description>The recent wave of reported incidents is only the beginning</description>
+      <pubDate>Tue, 15 Dec 2026 14:51:16 +0000</pubDate>
+    </item>
+    <item>
       <title>Is Oracle betting the house on OpenAI?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai</link>
       <description>Investors worry about Larry Ellison’s expensive push into cloud computing</description>
@@ -29,7 +83,7 @@
       <pubDate>Mon, 14 Dec 2026 19:11:56 +0000</pubDate>
     </item>
     <item>
-      <title>Why Muhammad Bin Salman is nowhere to be seen</title>
+      <title>Why Muhammad bin Salman is nowhere to be seen</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/14/why-muhammad-bin-salman-is-nowhere-to-be-seen</link>
       <description>Saudi Arabia is threatened by the Houthis—and lacks a plan to beat them</description>
       <pubDate>Mon, 14 Dec 2026 18:53:40 +0000</pubDate>
@@ -2949,60 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/29/ignore-ai-and-ask-for-that-pay-rise</link>
       <description>Fear of a technological revolution may be suppressing wages</description>
       <pubDate>Thu, 29 Oct 2026 09:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Andy Burnham’s government talks of change, then does nothing</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/10/29/andy-burnhams-government-talks-of-change-then-does-nothing</link>
-      <description>Britain’s unimpressive budget reveals a lack of ambition</description>
-      <pubDate>Thu, 29 Oct 2026 09:36:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Our forecast of the midterms’ outcome</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/28/our-forecast-of-the-midterms-outcome</link>
-      <description>The auguries are good for Democrats</description>
-      <pubDate>Wed, 28 Oct 2026 22:17:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Weil’s collapse and the death of corporate loyalty</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/28/weils-collapse-and-the-death-of-corporate-loyalty</link>
-      <description>Superstar talent is alluring. It is also dangerous</description>
-      <pubDate>Wed, 28 Oct 2026 21:10:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Another deadly train crash puts Spanish infrastructure in question</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/10/28/another-deadly-train-crash-puts-spanish-infrastructure-in-question</link>
-      <description>It is the second collision on the same line this year</description>
-      <pubDate>Wed, 28 Oct 2026 20:57:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel’s Jewish and Arab opposition parties should work together</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/10/28/israels-jewish-and-arab-opposition-parties-should-work-together</link>
-      <description>If they want to dislodge Binyamin Netanyahu from office, they need to act fast</description>
-      <pubDate>Wed, 28 Oct 2026 20:11:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s stock markets are the great global exception</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/28/chinas-stock-markets-are-the-great-global-exception</link>
-      <description>If the country is winning the future, why are its investors so glum?</description>
-      <pubDate>Wed, 28 Oct 2026 19:48:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why dogs catch yawns from their owners but not other dogs</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/10/28/why-dogs-catch-yawns-from-their-owners-but-not-other-dogs</link>
-      <description>Studies of wolves suggest the effect may be a result of domestication</description>
-      <pubDate>Wed, 28 Oct 2026 17:52:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>India’s ultra-cheap internet is about to get more expensive</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/10/28/indias-ultra-cheap-internet-is-about-to-get-more-expensive</link>
-      <description>Blame Jio, the country’s telecoms disrupter, going public</description>
-      <pubDate>Wed, 28 Oct 2026 17:49:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>South Africa’s “white party” looks for more black votes</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/10/28/south-africas-white-party-looks-for-more-black-votes</link>
-      <description>Local elections will highlight the ANC’s steep decline and the role of race in politics</description>
-      <pubDate>Wed, 28 Oct 2026 14:49:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
