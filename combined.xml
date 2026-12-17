@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>How the Big Apple came to loathe Big Tech</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech</link>
+      <description>New rules aimed at Amazon’s delivery system are only the latest scuffle</description>
+      <pubDate>Wed, 16 Dec 2026 21:50:16 +0000</pubDate>
+    </item>
+    <item>
       <title>Seven days on Haiti’s gang-riddled streets</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets</link>
       <description>Salvadoran soldiers and a UN-backed force are reclaiming chunks of the capital</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/briefing/2026/10/29/narendra-modi-and-the-battle-for-india</link>
       <description>India’s strongman has changed the country for good and ill. Now he is facing one of his sternest tests yet</description>
       <pubDate>Thu, 29 Oct 2026 11:17:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>The never-ending absurdity of global oil markets</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/10/29/the-never-ending-absurdity-of-global-oil-markets</link>
-      <description>Despite stronger Gulf exports, Brent is near its Iran-war peak</description>
-      <pubDate>Thu, 29 Oct 2026 11:16:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
