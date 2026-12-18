@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Do digestifs help digestion?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion</link>
+      <description>They might—were it not for the alcohol</description>
+      <pubDate>Fri, 18 Dec 2026 11:15:57 +0000</pubDate>
+    </item>
+    <item>
       <title>Dog owners want to ban fireworks. Maybe it’s time to ban dogs?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs</link>
       <description>Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well</description>
@@ -2996,12 +3002,6 @@
       <title>A tiny Pacific country rolls out universal basic income</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/10/29/a-tiny-pacific-country-rolls-out-universal-basic-income</link>
       <description>The Marshall Islands uses an American windfall to pay every citizen</description>
-      <pubDate>Thu, 29 Oct 2026 13:48:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>China loves to rank its cities. The government wants it to stop</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/10/29/china-loves-to-rank-its-cities-the-government-wants-it-to-stop</link>
-      <description>Annual city scorecards of all sorts are being torn up</description>
       <pubDate>Thu, 29 Oct 2026 13:48:04 +0000</pubDate>
     </item>
   </channel>
