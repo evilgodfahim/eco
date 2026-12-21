@@ -5,6 +5,30 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Hizbullah is challenging Lebanon’s government</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/21/hizbullah-is-challenging-lebanons-government</link>
+      <description>Meanwhile the UN’s much-maligned peacekeepers are leaving. They will be missed</description>
+      <pubDate>Mon, 21 Dec 2026 22:09:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>El Boletín newsletter: Festive traditions from Latin America</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/12/21/el-boletin-newsletter-festive-traditions-from-latin-america</link>
+      <description>Our correspondents look at seasonal celebrations in Uruguay, Mexico, Brazil and Colombia</description>
+      <pubDate>Mon, 21 Dec 2026 19:44:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>The War Room newsletter: Your questions answered</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered</link>
+      <description>Alex Turner, our defence editor, responds to readers in the final edition of 2026</description>
+      <pubDate>Mon, 21 Dec 2026 19:31:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bartleby newsletter: My books of the year</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year</link>
+      <description>Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing</description>
+      <pubDate>Mon, 21 Dec 2026 16:16:23 +0000</pubDate>
+    </item>
+    <item>
       <title>How private credit toughed out its annus horribilis</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis</link>
       <description>Rising defaults threaten a sequel</description>
@@ -2979,30 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/31/checks-and-balance-newsletter-democrats-nauseous-optimism</link>
       <description>Charlotte Howard, our US editor, on what to watch in the final days before the midterms</description>
       <pubDate>Sat, 31 Oct 2026 16:38:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cover Story newsletter: The Americans changing politics for the better</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/the-world-this-week/2026/10/31/cover-story-newsletter-the-americans-changing-politics-for-the-better</link>
-      <description>An exclusive look at how we designed our cover</description>
-      <pubDate>Sat, 31 Oct 2026 15:51:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>California’s billionaire tax is dividing Democrats</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/10/31/californias-billionaire-tax-is-dividing-democrats</link>
-      <description>The fight over the state’s ballot measure has national stakes</description>
-      <pubDate>Sat, 31 Oct 2026 14:50:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stalled on the front lines, Russia hits Ukraine harder</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/interactive/graphic-detail/2026/10/30/stalled-on-the-front-lines-russia-hits-ukraine-harder</link>
-      <description>Our tracker visualises a shift in the war</description>
-      <pubDate>Fri, 30 Oct 2026 18:58:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The War Room newsletter: The best warplanes in history</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/10/30/the-war-room-newsletter-the-best-warplanes-in-history</link>
-      <description>Richard Cockett, a senior editor, straps in to examine the greatest aircraft of all time</description>
-      <pubDate>Fri, 30 Oct 2026 16:56:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
