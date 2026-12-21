@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>How private credit toughed out its annus horribilis</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis</link>
+      <description>Rising defaults threaten a sequel</description>
+      <pubDate>Mon, 21 Dec 2026 13:45:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>California’s coastline is in retreat</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat</link>
+      <description>A super El Niño is forcing the state to reckon with rising seas</description>
+      <pubDate>Mon, 21 Dec 2026 12:32:02 +0000</pubDate>
+    </item>
+    <item>
       <title>Which economy did best in 2026?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026</link>
       <description>Our coveted gong considers GDP, stock-market returns, inflation and jobs</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/10/30/the-war-room-newsletter-the-best-warplanes-in-history</link>
       <description>Richard Cockett, a senior editor, straps in to examine the greatest aircraft of all time</description>
       <pubDate>Fri, 30 Oct 2026 16:56:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is brown rice really healthier than white rice?</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/10/30/is-brown-rice-really-healthier-than-white-rice</link>
-      <description>The scientific evidence goes against the grain</description>
-      <pubDate>Fri, 30 Oct 2026 16:20:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Off the Charts newsletter: Our favourite books about maps</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/10/30/off-the-charts-newsletter-our-favourite-books-about-maps</link>
-      <description>The Economist’s data team give their recommendations</description>
-      <pubDate>Fri, 30 Oct 2026 15:20:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
