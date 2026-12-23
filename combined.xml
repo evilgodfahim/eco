@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Off the Charts newsletter: The year in eight charts</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/12/22/off-the-charts-newsletter-the-year-in-eight-charts</link>
+      <description>Alex Selby-Boothroyd, head of data journalism, on The Economist‘s most striking charts in 2026</description>
+      <pubDate>Tue, 22 Dec 2026 21:39:33 +0000</pubDate>
+    </item>
+    <item>
       <title>How expensive will Christmas be this year?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/graphic-detail/2026/12/22/how-expensive-will-christmas-be-this-year</link>
       <description>The holiday season has rarely been cheaper. But prices are creeping up</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/11/01/hit-podcasts-reveal-the-angst-of-chinas-youth</link>
       <description>The government is getting twitchy about their growing popularity</description>
       <pubDate>Sun, 01 Nov 2026 10:35:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cheap data is great for Indians but not for India’s reputation</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/11/01/cheap-data-is-great-for-indians-but-not-for-indias-reputation</link>
-      <description>The internet brings out the worst in everyone</description>
-      <pubDate>Sun, 01 Nov 2026 09:39:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
