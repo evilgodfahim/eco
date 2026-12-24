@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>China has an anaconda strategy for unifying with Taiwan</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan</link>
+      <description>It is sending its coastguard around the island to tighten the squeeze</description>
+      <pubDate>Thu, 24 Dec 2026 13:10:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cartoon: Silent night?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night</link>
+      <description>A lighter take on the news</description>
+      <pubDate>Thu, 24 Dec 2026 12:38:59 +0000</pubDate>
+    </item>
+    <item>
       <title>How Iraq’s new strongman is gaining from America’s war with Iran</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran</link>
       <description>Donald Trump is puffing up the prime minister. Iran wants to puncture his clout</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/01/how-the-houthis-built-their-war-machine</link>
       <description>The rebels in Yemen are outgrowing their dependence on their patron</description>
       <pubDate>Sun, 01 Nov 2026 16:37:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Intensive parenting is no longer the preserve of the rich</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/11/01/intensive-parenting-is-no-longer-the-preserve-of-the-rich</link>
-      <description>But wealthy families still come out on top</description>
-      <pubDate>Sun, 01 Nov 2026 16:08:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI is disrupting the art of campaigning</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/01/ai-is-disrupting-the-art-of-campaigning</link>
-      <description>Candidates are using the technology to crunch data—and carry out dirty tricks</description>
-      <pubDate>Sun, 01 Nov 2026 14:10:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
