@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>How Iraq’s new strongman is gaining from America’s war with Iran</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran</link>
+      <description>Donald Trump is puffing up the prime minister. Iran wants to puncture his clout</description>
+      <pubDate>Wed, 23 Dec 2026 20:08:02 +0000</pubDate>
+    </item>
+    <item>
       <title>Who was the best CEO of 2026?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026</link>
       <description>We assess the world’s top-performing chief executives</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/01/ai-is-disrupting-the-art-of-campaigning</link>
       <description>Candidates are using the technology to crunch data—and carry out dirty tricks</description>
       <pubDate>Sun, 01 Nov 2026 14:10:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Will Poland’s war over the rule of law ever end?</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/01/will-polands-war-over-the-rule-of-law-ever-end</link>
-      <description>Liberals and populists are locked in an eternal struggle over the courts</description>
-      <pubDate>Sun, 01 Nov 2026 12:35:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
