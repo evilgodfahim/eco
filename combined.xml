@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>How fast do you lose fitness?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness</link>
+      <description>Gym rats seem to have it better than cardio nuts</description>
+      <pubDate>Fri, 25 Dec 2026 10:21:45 +0000</pubDate>
+    </item>
+    <item>
       <title>China has an anaconda strategy for unifying with Taiwan</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan</link>
       <description>It is sending its coastguard around the island to tighten the squeeze</description>
@@ -2997,12 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/01/forget-michigan-a-disaster-in-alaska-could-cost-democrats-the-senate</link>
       <description>The northernmost state has become the epicentre of election chicanery</description>
       <pubDate>Sun, 01 Nov 2026 17:01:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>How the Houthis built their war machine</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/01/how-the-houthis-built-their-war-machine</link>
-      <description>The rebels in Yemen are outgrowing their dependence on their patron</description>
-      <pubDate>Sun, 01 Nov 2026 16:37:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
