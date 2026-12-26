@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Donald Trump thinks Greenland is American now</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now</link>
+      <description>A year on, the episode has damaged America’s credibility</description>
+      <pubDate>Sat, 26 Dec 2026 16:43:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kenya joins a burgeoning club of African oil producers</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers</link>
+      <description>The move could help its economy in the long term</description>
+      <pubDate>Sat, 26 Dec 2026 16:37:33 +0000</pubDate>
+    </item>
+    <item>
       <title>How fast do you lose fitness?</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness</link>
       <description>Gym rats seem to have it better than cardio nuts</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/11/02/a-new-path-to-political-power-in-china-runs-through-state-firms</link>
       <description>China Inc has become a breeding ground for up-and-coming officials</description>
       <pubDate>Mon, 02 Nov 2026 16:58:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>As hackers run riot with AI, its makers want to cash in</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/11/01/as-hackers-run-riot-with-ai-its-makers-want-to-cash-in</link>
-      <description>OpenAI and Anthropic spy a big opportunity in cyber-security</description>
-      <pubDate>Sun, 01 Nov 2026 21:41:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Forget Michigan. A disaster in Alaska could cost Democrats the Senate</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/01/forget-michigan-a-disaster-in-alaska-could-cost-democrats-the-senate</link>
-      <description>The northernmost state has become the epicentre of election chicanery</description>
-      <pubDate>Sun, 01 Nov 2026 17:01:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
