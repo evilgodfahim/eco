@@ -5,6 +5,24 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Deaths from car crashes are rising in American cities</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities</link>
+      <description>Bigger cars are only part of the problem</description>
+      <pubDate>Sun, 27 Dec 2026 15:54:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delhi is at last getting serious about cleaning up its air</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air</link>
+      <description>India’s capital has taken the first step in a very long journey</description>
+      <pubDate>Sun, 27 Dec 2026 14:34:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Venezuela could be one of Donald Trump’s greatest foreign triumphs</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs</link>
+      <description>Progress is remarkable. But there is a long way to go</description>
+      <pubDate>Sun, 27 Dec 2026 14:01:53 +0000</pubDate>
+    </item>
+    <item>
       <title>Donald Trump thinks Greenland is American now</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now</link>
       <description>A year on, the episode has damaged America’s credibility</description>
@@ -2985,24 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/02/frances-unhappy-countryside-turns-to-the-populist-right</link>
       <description>In long-suffering villages, Marine Le Pen has come to stand for hope</description>
       <pubDate>Mon, 02 Nov 2026 18:20:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>The War Room newsletter: Canada’s fighter-jet dilemma</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/11/02/the-war-room-newsletter-canadas-fighter-jet-dilemma</link>
-      <description>Alex Turner, our defence editor, looks at a choice between the Gripen and the F-35</description>
-      <pubDate>Mon, 02 Nov 2026 17:42:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>The fight for the soul of the Australian right</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/asia/2026/11/02/the-fight-for-the-soul-of-the-australian-right</link>
-      <description>Can a special-forces veteran stop the rise of Pauline Hanson?</description>
-      <pubDate>Mon, 02 Nov 2026 17:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>A new path to political power in China runs through state firms</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/11/02/a-new-path-to-political-power-in-china-runs-through-state-firms</link>
-      <description>China Inc has become a breeding ground for up-and-coming officials</description>
-      <pubDate>Mon, 02 Nov 2026 16:58:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
