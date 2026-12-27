@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Cruise holidays are bigger than ever</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever</link>
+      <description>Supersize vessels are luring ever more passengers</description>
+      <pubDate>Sun, 27 Dec 2026 17:53:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can America beat China in open AI models?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models</link>
+      <description>Amazon, Nvidia and others are taking up the fight</description>
+      <pubDate>Sun, 27 Dec 2026 17:29:32 +0000</pubDate>
+    </item>
+    <item>
       <title>Deaths from car crashes are rising in American cities</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities</link>
       <description>Bigger cars are only part of the problem</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/02/as-voters-head-to-the-polls-democrats-bet-that-discontent-will-power-their-victory</link>
       <description>Our latest forecast of the midterms’ outcome</description>
       <pubDate>Mon, 02 Nov 2026 21:53:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>The quest for immortality has become serious business</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/11/02/the-quest-for-immortality-has-become-serious-business</link>
-      <description>As entrepreneurs peddle scans and supplements, biotechs are probing the mysteries of ageing</description>
-      <pubDate>Mon, 02 Nov 2026 21:39:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>France’s unhappy countryside turns to the populist right</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/02/frances-unhappy-countryside-turns-to-the-populist-right</link>
-      <description>In long-suffering villages, Marine Le Pen has come to stand for hope</description>
-      <pubDate>Mon, 02 Nov 2026 18:20:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
