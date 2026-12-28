@@ -5,6 +5,36 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>As Russia gets desperate, the grey zone gets nastier</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier</link>
+      <description>A missile in Finland and a blast in Serbia look like retaliation for Ukraine</description>
+      <pubDate>Mon, 28 Dec 2026 19:31:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI is making recruiters return to old talent-hunting ways</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways</link>
+      <description>Bot-generated CVs are eroding the value of digital applications</description>
+      <pubDate>Mon, 28 Dec 2026 18:44:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>China scoffs at America’s new chip controls</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls</link>
+      <description>But its threats of retaliation betray its worries</description>
+      <pubDate>Mon, 28 Dec 2026 18:20:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>The White House wants to overhaul America’s drugs regulator</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator</link>
+      <description>The agency has seen turnover, chaos and a few good ideas</description>
+      <pubDate>Mon, 28 Dec 2026 17:30:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Donald Trump’s justification for bombing Cuba does not add up</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up</link>
+      <description>His administration has made no secret of its desire for regime change</description>
+      <pubDate>Mon, 28 Dec 2026 12:04:43 +0000</pubDate>
+    </item>
+    <item>
       <title>Cruise holidays are bigger than ever</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever</link>
       <description>Supersize vessels are luring ever more passengers</description>
@@ -31,7 +61,7 @@
     <item>
       <title>Venezuela could be one of Donald Trump’s greatest foreign triumphs</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs</link>
-      <description>Progress is remarkable. But there is a long way to go</description>
+      <description>Cuba is another matter. But an earlier foreign intervention is looking remarkably successful</description>
       <pubDate>Sun, 27 Dec 2026 14:01:53 +0000</pubDate>
     </item>
     <item>
@@ -2973,36 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/03/cafe-europa-newsletter-the-story-of-russias-last-free-newspaper</link>
       <description>Matt Steinglass, our Europe editor, meets the larger-than-life character behind Novaya Gazeta</description>
       <pubDate>Tue, 03 Nov 2026 18:39:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Middle East Dispatch newsletter: How Palestinians voted in Israel’s election</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/03/middle-east-dispatch-newsletter-how-palestinians-voted-in-israels-election</link>
-      <description>Nicolas Pelham, our Middle East correspondent, looks at the Palestinians choosing participation over confrontation</description>
-      <pubDate>Tue, 03 Nov 2026 18:04:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>US midterms 2026: live results</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/interactive/2026/us-midterms/results/summary</link>
-      <description>Follow all the races in the Senate and the House of Representatives</description>
-      <pubDate>Tue, 03 Nov 2026 12:47:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers are exploiting Africa’s digital identities</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/11/03/hackers-are-exploiting-africas-digital-identities</link>
-      <description>Governments are embracing new databases. So are criminals</description>
-      <pubDate>Tue, 03 Nov 2026 09:32:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wanted: a news researcher in Beijing</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/china/2026/11/03/wanted-a-news-researcher-in-beijing</link>
-      <description>Work with the Beijing bureau of The Economist</description>
-      <pubDate>Tue, 03 Nov 2026 09:28:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>As voters head to the polls, Democrats bet that discontent will power their victory</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/02/as-voters-head-to-the-polls-democrats-bet-that-discontent-will-power-their-victory</link>
-      <description>Our latest forecast of the midterms’ outcome</description>
-      <pubDate>Mon, 02 Nov 2026 21:53:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
