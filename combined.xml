@@ -5,6 +5,24 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>The chip war has entered a dangerous new phase</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase</link>
+      <description>America’s latest round of export controls is the toughest yet</description>
+      <pubDate>Tue, 29 Dec 2026 18:33:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Will the stock market crash at last in 2027?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027</link>
+      <description>Not necessarily. But growth in profits looks unsustainably hot</description>
+      <pubDate>Tue, 29 Dec 2026 17:53:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>South Sudan’s leaders have run the country into the ground</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground</link>
+      <description>Outsiders who helped forge the state have let them do it</description>
+      <pubDate>Tue, 29 Dec 2026 14:43:49 +0000</pubDate>
+    </item>
+    <item>
       <title>As Russia gets desperate, the grey zone gets nastier</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier</link>
       <description>A missile in Finland and a blast in Serbia look like retaliation for Ukraine</description>
@@ -2985,24 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/11/03/chinas-ai-stock-market-struggles-are-a-warning</link>
       <description>What happens when the supply of new tech catches up with demand?</description>
       <pubDate>Tue, 03 Nov 2026 20:48:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Besieged by war, Saudi Aramco continues to gush profits</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/11/03/besieged-by-war-saudi-aramco-continues-to-gush-profits</link>
-      <description>Higher oil prices comfortably make up for bombed facilities</description>
-      <pubDate>Tue, 03 Nov 2026 20:36:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>America’s renters are in serious trouble</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/11/03/americas-renters-are-in-serious-trouble</link>
-      <description>Several gauges of their financial health are flashing red</description>
-      <pubDate>Tue, 03 Nov 2026 19:06:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Café Europa newsletter: The story of Russia’s last free newspaper</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/03/cafe-europa-newsletter-the-story-of-russias-last-free-newspaper</link>
-      <description>Matt Steinglass, our Europe editor, meets the larger-than-life character behind Novaya Gazeta</description>
-      <pubDate>Tue, 03 Nov 2026 18:39:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
