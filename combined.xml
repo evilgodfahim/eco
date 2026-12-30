@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>What was the biggest news of 2026?</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks</link>
+      <description>See who and what dominated the year</description>
+      <pubDate>Wed, 30 Dec 2026 18:37:19 +0000</pubDate>
+    </item>
+    <item>
       <title>The UN’s inability to pick a leader shows a deeper malaise</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise</link>
       <description>Division among its members is accelerating its descent into irrelevance</description>
@@ -191,9 +197,9 @@
       <pubDate>Wed, 30 Dec 2026 11:09:23 +0000</pubDate>
     </item>
     <item>
-      <title>On the hunt for AI in productivity statistics</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics</link>
-      <description>Evidence is elusive, even in places that ought to be leading indicators</description>
+      <title>AI doesn’t seem to have lifted productivity</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity</link>
+      <description>We search high and low. But even in the most promising places, the technology’s impact appears limited</description>
       <pubDate>Wed, 30 Dec 2026 11:08:31 +0000</pubDate>
     </item>
     <item>
@@ -2996,12 +3002,6 @@
       <title>The leftists who want to seize Berlin’s apartments</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/05/the-leftists-who-want-to-seize-berlins-apartments</link>
       <description>Die Linke’s radicalism makes it hard for it to form a coalition</description>
-      <pubDate>Thu, 05 Nov 2026 13:58:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>War-battered Ukraine risks a demographic collapse</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/11/05/war-battered-ukraine-risks-a-demographic-collapse</link>
-      <description>Birth rates are plunging and Russia is celebrating</description>
       <pubDate>Thu, 05 Nov 2026 13:58:17 +0000</pubDate>
     </item>
   </channel>
