@@ -5,6 +5,18 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Surging electricity investment is transforming life in the global south</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</link>
+      <description>Its power systems are developing very differently to those of the rich world</description>
+      <pubDate>Tue, 29 Dec 2026 20:14:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>The thorny politics of America’s strike on Cuba</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba</link>
+      <description>Donald Trump’s military power and political strength are diverging</description>
+      <pubDate>Tue, 29 Dec 2026 19:34:42 +0000</pubDate>
+    </item>
+    <item>
       <title>The chip war has entered a dangerous new phase</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase</link>
       <description>America’s latest round of export controls is the toughest yet</description>
@@ -2991,18 +3003,6 @@
       <link>https://archive.is/o/nuunc/https://www.economist.com/united-states/2026/11/03/midterms-coverage</link>
       <description>Results, reactions and analysis from our editors and correspondents</description>
       <pubDate>Tue, 03 Nov 2026 22:21:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fear united Europe. Nationalism may tear it apart</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/11/03/fear-united-europe-nationalism-may-tear-it-apart</link>
-      <description>Donald Trump and Vladimir Putin made Europe serious about its own defences. That may not last</description>
-      <pubDate>Tue, 03 Nov 2026 22:13:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>China’s AI stock-market struggles are a warning</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/finance-and-economics/2026/11/03/chinas-ai-stock-market-struggles-are-a-warning</link>
-      <description>What happens when the supply of new tech catches up with demand?</description>
-      <pubDate>Tue, 03 Nov 2026 20:48:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
