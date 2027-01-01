@@ -5,6 +5,12 @@
     <link>https://yourusername.github.io/combined.xml</link>
     <description>Combined feed: The Economist and Project Syndicate with archive.is links</description>
     <item>
+      <title>Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none</title>
+      <link>https://archive.is/o/nuunc/https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none</link>
+      <description>An exclusive look at how we designed our cover</description>
+      <pubDate>Fri, 01 Jan 2027 12:49:54 +0000</pubDate>
+    </item>
+    <item>
       <title>A joke on Vladimir Putin’s Russia is the funniest New Year meme</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/europe/2026/12/31/a-joke-on-vladimir-putins-russia-is-the-funniest-new-year-meme</link>
       <description>Please line up to be killed</description>
@@ -2996,12 +3002,6 @@
       <title>The digital world is making Islam more diverse</title>
       <link>https://archive.is/o/nuunc/https://www.economist.com/international/2026/11/05/the-digital-world-is-making-islam-more-diverse</link>
       <description>Muslims are young, online and playing by their own rules</description>
-      <pubDate>Thu, 05 Nov 2026 13:58:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Business</title>
-      <link>https://archive.is/o/nuunc/https://www.economist.com/the-world-this-week/2026/11/05/business</link>
-      <description></description>
       <pubDate>Thu, 05 Nov 2026 13:58:17 +0000</pubDate>
     </item>
   </channel>
